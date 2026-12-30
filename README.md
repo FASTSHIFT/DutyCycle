@@ -97,6 +97,8 @@ python main.py
 
 通过串口终端（115200 8N1）进行配置，详见 [命令说明文档](./Document/Commands.md)。
 
+调试串口时，可在 [PCB 布局图](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FFASTSHIFT%2FDutyCycle%2Fblob%2Fmain%2FHardware%2FDutyCycle.kicad_pcb&view=pcb) 上找到同一排的四个测试点。对照[原理图](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FFASTSHIFT%2FDutyCycle%2Fblob%2Fmain%2FHardware%2FDutyCycle.kicad_sch&view=schematic)，TP1 是 `DEBUG_TX`（PA9），TP2 是 `DEBUG_RX`（PA10），另外两个测试点 TP3 和 TP4 分别是 SWDIO 和 SWCLK。
+
 常用命令：
 - `clock -c SET -y 2025 -m 1 -d 1 -H 12 -M 0 -S 0` - 设置时间
 - `alarm -c SET -i 0 -H 7 -M 30 -m 1` - 设置闹钟
