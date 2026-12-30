@@ -33,6 +33,8 @@ DutyCycle/
     └── SerialUtils/    # 串口工具和驱动
 ```
 
+ECAD Forge · [DutyCycle 原理图](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FFASTSHIFT%2FDutyCycle%2Fblob%2Fmain%2FHardware%2FDutyCycle.kicad_sch&view=schematic) · [DutyCycle PCB 布局](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FFASTSHIFT%2FDutyCycle%2Fblob%2Fmain%2FHardware%2FDutyCycle.kicad_pcb&view=pcb)
+
 ## 快速开始
 
 ### 下载
